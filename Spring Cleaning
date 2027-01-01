@@ -1,0 +1,16 @@
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+class Codechef
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		Scanner sc=new Scanner(System.in);
+		int s_room=sc.nextInt();
+		int l_room=sc.nextInt();
+		int result=(s_room*30)+(l_room*60);
+		System.out.println(result);
+
+	}
+}
