@@ -1,0 +1,21 @@
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+class Codechef
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		Scanner sc=new Scanner(System.in);
+		int gift=sc.nextInt();
+		int voucher=sc.nextInt();
+		int result=0;
+		if(gift>voucher){
+		    result=gift-voucher;
+		}else{
+		    result=0;
+		}
+		System.out.println(result);
+
+	}
+}
