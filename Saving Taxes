@@ -1,0 +1,33 @@
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+class Codechef
+{
+    void Saving_Taxes(int a,int b){
+        int effective_income;
+        if(a==b){
+            System.out.println("0");
+        }
+        else if(a>b){
+            System.out.println(a-b);
+        }else{
+            System.out.println(b-a);
+        }
+        
+    }
+    
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		Scanner sc=new Scanner(System.in);
+		int T=sc.nextInt();
+		Codechef c=new Codechef();
+		
+		for(int i=1;i<=T;i++){
+		    int a=sc.nextInt();
+		    int b=sc.nextInt();
+		    c.Saving_Taxes(a,b);
+		}
+
+	}
+}
